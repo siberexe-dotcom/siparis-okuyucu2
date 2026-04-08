@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Sipariş Okuyucu",
+  "version": "1.0.0",
+  "description": "Yemeksepeti sipariş bilgilerini otomatik okur",
+  "permissions": ["activeTab"],
+  "content_scripts": [
+    {
+      "matches": ["https://partner-app.yemeksepeti.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
